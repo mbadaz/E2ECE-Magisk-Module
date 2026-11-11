@@ -3,6 +3,9 @@
 
 ## Changelog
 
+## v1.7.3
+* Fixed date time zone bug
+
 ## v1.7.2
 * Fixed bugs in eSIM Connectivity Test
 * Fixed bugs in Web browsing test
