@@ -3,6 +3,9 @@
 
 ## Changelog
 
+## v1.8.0
+* Added extra call KPIs to the voice call test obtained from system radio logs.
+
 ## v1.7.3
 * Fixed date time zone bug
 
